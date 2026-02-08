@@ -1,0 +1,6 @@
+*.o
+Main
+a.out
+.DS_Store
+.vscode/
+
